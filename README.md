@@ -68,4 +68,4 @@ Este proyecto es de código abierto y está disponible bajo la licencia MIT.
 
 ---
 
-Hecho con ❤️ para la comunidad de anime
+
